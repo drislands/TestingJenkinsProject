@@ -1,7 +1,7 @@
 import com.islands.testing.jenkins.Main
 import spock.lang.Specification
 
-class Tests extends Specification {
+class BasicTests extends Specification {
     def "succeeding test"() {
         given:
         def x = 5
